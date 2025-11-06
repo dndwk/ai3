@@ -69,10 +69,15 @@ st.markdown("---")
 # ======================
 CONTENT_BY_LABEL: dict[str, dict[str, list[str]]] = {
     # 예)
-    # "짬뽕": {
+     labels[0]: {
+       "texts": ["치마", "예쁜", "학생이 입는 옷"],
+       "images": ["https://.../jjampong1.jpg", "https://.../jjampong2.jpg"],
+       "videos": ["https://youtu.be/XXXXXXXXXXX"]
+     },
+     # "짬뽕": {
     #   "texts": ["짬뽕의 특징과 유래", "국물 맛 포인트", "지역별 스타일 차이"],
-    #   "images": ["https://.../jjampong1.jpg", "https://.../jjampong2.jpg"],
-    #   "videos": ["https://youtu.be/XXXXXXXXXXX"]
+    #   "images": ["https://www.ekn.kr/mnt/file/202102/20210223001513009_1.jpg"],
+    #   "videos": ["https://www.youtube.com/shorts/wzIXQnsi8Ck"]
     # },
 }
 
